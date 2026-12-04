@@ -40,8 +40,8 @@ export default function MenuExplorer() {
         {menuData[active].map((it) => {
           const t = it.tag ? tagStyle[it.tag] : null;
           return (
-            <article key={it.name} className="flex gap-5 rounded-xl bg-white p-4 shadow-[0_2px_14px_rgba(0,0,0,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(0,0,0,0.09)]">
-              <div className="relative size-[120px] shrink-0 overflow-hidden rounded-lg bg-neutral-100">
+            <article key={it.name} className="flex gap-3 rounded-xl bg-white p-3 sm:gap-5 sm:p-4 shadow-[0_2px_14px_rgba(0,0,0,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(0,0,0,0.09)]">
+              <div className="relative size-[84px] sm:size-[120px] shrink-0 overflow-hidden rounded-lg bg-neutral-100">
                 <Image src={img(it.img, 300)} alt={it.name} fill sizes="120px" className="object-cover" />
               </div>
               <div className="flex min-w-0 flex-1 flex-col justify-center">
