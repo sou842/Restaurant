@@ -6,6 +6,7 @@ A collection of restaurant website designs. Each design lives in its own folder 
 |---|---|---|
 | [restaurant-01](./restaurant-01) | Next.js, Tailwind CSS, lucide-react | Home, Menu, About, Shop, Blog, Contact, Book a Table |
 | [restaurant-02](./restaurant-02) | Next.js, Tailwind CSS, lucide-react | Home (single-page landing), Menu, Our story, Experiences, Journal, Contact, Book a table, Privacy Policy, Terms & Conditions |
+| [restaurant-03](./restaurant-03) | Next.js, Tailwind CSS, lucide-react | Home, Menu (category tabs), About, Offers, Services, Hearty breakfast, Health & Safety, Book a table, Contact, full-screen menu overlay |
 
 ## Run a project
 
