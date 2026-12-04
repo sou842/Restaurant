@@ -5,6 +5,7 @@ A collection of restaurant website designs. Each design lives in its own folder 
 | Folder | Stack | Pages |
 |---|---|---|
 | [restaurant-01](./restaurant-01) | Next.js, Tailwind CSS, lucide-react | Home, Menu, About, Shop, Blog, Contact, Book a Table |
+| [restaurant-02](./restaurant-02) | Next.js, Tailwind CSS, lucide-react | Single-page landing (hero, story, menu tabs, values slider, experiences, reviews, journal, booking, footer) |
 
 ## Run a project
 
@@ -14,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Brand name, phone, address etc. are set in `src/site.ts`.
+Open http://localhost:3000. Brand name, phone, address etc. are set in each project's `src/site.ts`.
 
 ## Adding another design
 
