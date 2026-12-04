@@ -16,7 +16,7 @@ export default function Story() {
             <div className="space-y-5 text-[14px] leading-relaxed text-white/85">
               <p>{site.name} began with a simple idea: let beautiful ingredients speak for themselves. Our kitchen follows the rhythm of local farms, turning each harvest into something worth lingering over.</p>
               <p>Come for a favorite dish. Stay for another glass. There&apos;s always room at our table.</p>
-              <PillButton tone="light" href="#journal">Get to know {site.name}</PillButton>
+              <PillButton tone="light" href="/about">Get to know {site.name}</PillButton>
             </div>
             <Photo id={I.dining} className="h-[130px] rounded-lg" w={600} />
           </div>

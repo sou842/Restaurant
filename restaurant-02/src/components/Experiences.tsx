@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { I } from "@/lib";
 import { Eyebrow, H2, Photo } from "./ui";
@@ -19,9 +20,9 @@ export default function Experiences() {
             <h3 className="mt-3 font-serif text-[28px] leading-none text-forest">{c.title}</h3>
             <Photo id={c.img} className="mt-4 h-[230px] rounded-lg" w={800} />
             <p className="mt-4 text-[12px] leading-relaxed text-ink/70">{c.desc}</p>
-            <a href="#visit" className="mt-4 inline-flex items-center gap-2 border-b border-forest pb-1 text-[11px] font-medium text-forest">
+            <Link href="/book" className="mt-4 inline-flex items-center gap-2 border-b border-forest pb-1 text-[11px] font-medium text-forest">
               {c.cta} <ArrowRight size={12} />
-            </a>
+            </Link>
           </article>
         ))}
       </div>

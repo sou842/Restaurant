@@ -44,7 +44,7 @@ export default function MenuSection() {
       <p className="mt-8 flex items-center justify-center gap-2 text-[11px] text-ink/70">
         <Leaf size={12} /> Our menu changes with the harvest. Please tell us about any dietary needs.
       </p>
-      <div className="mt-5"><PillButton href="#">View the full menu</PillButton></div>
+      <div className="mt-5"><PillButton href="/menu">View the full menu</PillButton></div>
     </section>
   );
 }

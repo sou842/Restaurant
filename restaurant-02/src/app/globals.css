@@ -14,7 +14,7 @@
 
 html { scroll-behavior: smooth; }
 body {
-  background: #6d8296;
+  background: var(--color-sand);
   color: var(--color-ink);
   font-family: var(--font-body), system-ui, sans-serif;
 }

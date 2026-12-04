@@ -1,31 +1,13 @@
 import Image from "next/image";
-import { Leaf, Star, UtensilsCrossed } from "lucide-react";
+import { Star } from "lucide-react";
 import { I, img } from "@/lib";
-import { navLinks, site } from "@/site";
+import { site } from "@/site";
 import { PillButton, Photo } from "./ui";
-
-export function Logo({ light }: { light?: boolean }) {
-  return (
-    <a href="#top" className={`flex items-center gap-2 font-serif text-[28px] ${light ? "text-white" : "text-forest"}`}>
-      <Leaf size={18} /> {site.name.toLowerCase()}.
-    </a>
-  );
-}
 
 export default function Hero() {
   return (
-    <section id="top" className="rounded-t-[28px] bg-sand px-6 pb-16 pt-5 sm:px-10">
-      <header className="flex items-center justify-between">
-        <nav className="hidden gap-6 text-[12px] md:flex">
-          {navLinks.map((l) => <a key={l.href} href={l.href} className="hover:text-forest/60">{l.label}</a>)}
-        </nav>
-        <div className="md:absolute md:left-1/2 md:-translate-x-1/2"><Logo /></div>
-        <a href="#visit" className="ml-auto flex items-center gap-2 rounded-full bg-forest py-1.5 pl-4 pr-1.5 text-[12px] text-white">
-          Book a table <span className="grid size-6 place-items-center rounded-full bg-white text-forest"><UtensilsCrossed size={11} /></span>
-        </a>
-      </header>
-
-      <div className="mt-12 grid items-center gap-10 lg:grid-cols-[1fr_1.05fr_0.8fr]">
+    <section id="top" className="bg-sand px-6 pb-16 pt-8 sm:px-10">
+      <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.05fr_0.8fr]">
         <div>
           <p className="text-[11px] text-ink/60">[[ {site.tagline} ]]</p>
           <h1 className="mt-5 font-serif text-[56px] leading-[1.02] text-forest sm:text-[72px]">
@@ -55,7 +37,7 @@ export default function Hero() {
               <span className="flex text-orange-500">{Array.from({ length: 5 }).map((_, i) => <Star key={i} size={11} className="fill-current" />)}</span>
             </p>
             <p className="mt-1 text-[10px] text-ink/50">Trusted globally by our clients</p>
-            <div className="mt-3"><PillButton href="#menu">Explore the menu</PillButton></div>
+            <div className="mt-3"><PillButton href="/menu">Explore the menu</PillButton></div>
           </div>
         </div>
       </div>

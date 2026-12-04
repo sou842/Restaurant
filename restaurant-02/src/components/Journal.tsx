@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { posts } from "@/lib";
 import { Eyebrow, H2, Photo, PillButton } from "./ui";
 
@@ -13,13 +14,13 @@ export default function Journal() {
             <p className="mt-4 text-[9px] font-medium uppercase text-ink/60">{p.tag}</p>
             <div className="mt-2 flex items-end justify-between gap-3">
               <h3 className="text-[13px] font-medium leading-snug">{p.title}</h3>
-              <a href="#" className="shrink-0 text-[10px] text-forest underline">Read More</a>
+              <Link href="/journal" className="shrink-0 text-[10px] text-forest underline">Read More</Link>
             </div>
             <p className="mt-2 text-[10px] text-ink/50">{p.date}</p>
           </article>
         ))}
       </div>
-      <div className="mt-10"><PillButton>Explore the journal</PillButton></div>
+      <div className="mt-10"><PillButton href="/journal">Explore the journal</PillButton></div>
     </section>
   );
 }
