@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ChevronDown, Menu, Phone, ShoppingCart, UtensilsCrossed, X } from "lucide-react";
 import { nav, site } from "@/site";
 
-export default function Navbar() {
+export default function Navbar({ name }: { name: string }) {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
@@ -14,7 +14,7 @@ export default function Navbar() {
       <div className="flex h-[64px] items-center justify-between gap-3 px-4 sm:px-6 md:h-[72px] lg:px-8">
         <Link href="/" onClick={close} className="flex shrink-0 items-center gap-2 whitespace-nowrap font-serif text-[24px] text-brand md:gap-2.5 md:text-[30px]">
           <span className="grid size-8 place-items-center rounded-full bg-brand text-white md:size-9"><UtensilsCrossed size={16} /></span>
-          {site.name}
+          {name}
         </Link>
         <nav className="hidden items-center gap-5 text-[14px] font-medium md:flex lg:gap-8">
           {nav.map((l) => (

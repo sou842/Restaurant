@@ -1,18 +1,20 @@
 import Link from "next/link";
 import { AtSign, Camera, Globe, Link2, MapPin, Mail, Phone } from "lucide-react";
 import { site } from "@/site";
+import { getSiteName } from "@/siteName";
 import Logo from "./Logo";
 
 const quick = [["Home", "/"], ["Our story", "/about"], ["Menu", "/menu"], ["Experiences", "/experiences"]];
 const resource = [["Journal", "/journal"], ["Book a table", "/book"], ["Privacy Policy", "/privacy"], ["Terms & Conditions", "/terms"]];
 
-export default function Footer() {
+export default async function Footer() {
+  const name = await getSiteName();
   return (
     <footer className="bg-forest-deep px-6 py-10 sm:px-10">
       <div className="mx-auto max-w-[1100px] rounded-2xl bg-sand p-8 text-ink">
         <div className="grid gap-8 sm:grid-cols-[1.3fr_1fr_1fr_1.3fr]">
           <div>
-            <Logo />
+            <Logo name={name} />
             <p className="mt-3 text-[11px] text-ink/60">Good food. Good company.<br />Rooted in the season.</p>
             <div className="mt-4 flex gap-2">
               {[Globe, AtSign, Camera, Link2].map((Icon, k) => (
@@ -31,7 +33,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <p className="mt-8 text-center text-[10px] text-ink/50">© {new Date().getFullYear()} {site.name}. Rooted in the season.</p>
+        <p className="mt-8 text-center text-[10px] text-ink/50">© {new Date().getFullYear()} {name}. Rooted in the season.</p>
       </div>
     </footer>
   );

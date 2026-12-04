@@ -17,6 +17,10 @@ npm run dev
 
 Open http://localhost:3000. Brand name, phone, address etc. are set in each project's `src/site.ts`.
 
+## Changing the restaurant name per link
+
+Add `?title=` to any URL to rebrand the site for that visitor, e.g. `https://your-site.com/?title=Olive%20Garden`. The name updates in the logo, footer, page titles and about text, and is remembered for 30 days (cookie) while they browse other pages. Use `?title=` (empty) to reset to the default from `src/site.ts`. This is handled by `src/proxy.ts` and `src/siteName.ts` in each project.
+
 ## Adding another design
 
 Create a new folder (e.g. `restaurant-02`) at the repo root and add it to the table above.

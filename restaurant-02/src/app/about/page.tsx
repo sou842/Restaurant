@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import { I, team, timeline } from "@/lib";
 import { site } from "@/site";
+import { getSiteName } from "@/siteName";
 import PageHeader from "@/components/PageHeader";
 import Values from "@/components/Values";
 import { Photo, PillButton } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Our story" };
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const name = await getSiteName();
   return (
     <>
       <PageHeader eyebrow="Our story" title={<>A good meal.<br />An even better feeling.</>} desc={site.description} />
@@ -15,7 +17,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1100px] items-center gap-10 md:grid-cols-2">
           <Photo id={I.board} className="h-[380px] rounded-2xl" w={1000} />
           <div className="space-y-4 text-[14px] leading-relaxed text-ink/75">
-            <p>{site.name} began with a simple idea: let beautiful ingredients speak for themselves. Our kitchen follows the rhythm of local farms, turning each harvest into something worth lingering over.</p>
+            <p>{name} began with a simple idea: let beautiful ingredients speak for themselves. Our kitchen follows the rhythm of local farms, turning each harvest into something worth lingering over.</p>
             <p>Come for a favorite dish. Stay for another glass. There&apos;s always room at our table.</p>
             <PillButton href="/menu">See the menu</PillButton>
           </div>

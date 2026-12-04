@@ -7,7 +7,7 @@ import { Menu, UtensilsCrossed, X } from "lucide-react";
 import { navLinks } from "@/site";
 import Logo from "./Logo";
 
-export default function Navbar() {
+export default function Navbar({ name }: { name: string }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const active = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
@@ -15,7 +15,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 bg-sand/90 backdrop-blur">
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 sm:px-10">
-        <Logo />
+        <Logo name={name} />
         <nav className="hidden gap-6 text-[12px] lg:flex">
           {navLinks.map((l) => (
             <Link key={l.href} href={l.href} className={active(l.href) ? "font-medium text-forest underline underline-offset-8" : "hover:text-forest/60"}>{l.label}</Link>
